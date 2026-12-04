@@ -81,7 +81,8 @@ Pairing uses the free PeerJS signalling server once to introduce the two devices
 
 ## 📲 Install as an app
 
-- **Android (Chrome or Edge):** tap **📲 Install app** in the menu header.
+- **Android app (APK):** download the `.apk` from the [latest release](https://github.com/SRathinaGiri/3DLabyrinth/releases/latest) and open it on your phone (allow installing from your browser when asked). Later APKs install over it and keep your progress.
+- **Android (Chrome or Edge):** or tap **📲 Install app** in the menu header.
 - **iPhone / iPad (Safari):** Share → **Add to Home Screen** (the install button shows the steps).
 - **Windows / Mac:** click the install icon in the address bar.
 
@@ -93,6 +94,8 @@ Once installed it works fully offline. No account, no ads, no tracking. On phone
 
 <details>
 <summary><b>Run, test and release</b></summary>
+
+**Android app.** `npm run sync` copies the game into the Capacitor project in `android/`. Every push to `main` runs `.github/workflows/android-apk.yml`, which tests, builds a signed APK and an `.aab` (for Google Play) and publishes them as a release; the version comes from `manifest.json`. Signing needs the repository secrets `ANDROID_KEYSTORE_BASE64` and `ANDROID_KEYSTORE_PASSWORD` (and `ANDROID_KEY_ALIAS` if not `srgcalendar`). Without them the workflow only checks that the app builds.
 
 ES modules need a web server:
 

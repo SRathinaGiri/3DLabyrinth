@@ -10,3 +10,7 @@ node_modules/
 
 # Promo capture output (frames, mp4, gifs)
 tools/promo/out/
+
+# Android (Capacitor) build output
+node_modules/
+www/

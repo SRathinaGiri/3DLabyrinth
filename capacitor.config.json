@@ -1,0 +1,11 @@
+{
+  "appId": "com.srathinagiri.labyrinth",
+  "appName": "3D Labyrinth",
+  "webDir": "www",
+  "backgroundColor": "#020617",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
